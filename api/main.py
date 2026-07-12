@@ -2141,6 +2141,8 @@ def root_compliance_sar_package(body: SARPackageRequest) -> FileResponse:
 @app.get("/compliance/audit-trail/{wallet}", dependencies=[Depends(require_compliance_key)], include_in_schema=False)
 def root_compliance_audit_trail(wallet: str) -> list[dict]:
     from detection.compliance_exporter import get_audit_trail
+import utils.transport
+import utils.session
     validate_stellar_address(wallet)
     return get_audit_trail(wallet)
 
