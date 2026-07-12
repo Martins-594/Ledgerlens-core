@@ -11,7 +11,6 @@ htmlcov/
 venv/
 
 # Environment
-.env
 
 # Data & models (large/binary artifacts, not checked into core)
 data/
@@ -30,8 +29,13 @@ drift_reports/
 site/
 
 # Editors
-.vscode/
 .idea/
 
 # Project specific
 somzilla.md
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
+node_modules
