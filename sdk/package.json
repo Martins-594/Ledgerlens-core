@@ -31,10 +31,10 @@
     "dist"
   ],
   "scripts": {
-    "build": "npm run build:esm && npm run build:cjs && npm run build:types",
-    "build:esm": "tsc --project tsconfig.esm.json",
-    "build:cjs": "tsc --project tsconfig.cjs.json",
-    "build:types": "tsc --project tsconfig.types.json",
+    "build": "node init && npm run build:esm && npm run build:cjs && npm run build:types",
+    "build:esm": "node init && tsc --project tsconfig.esm.json",
+    "build:cjs": "node init && tsc --project tsconfig.cjs.json",
+    "build:types": "node init && tsc --project tsconfig.types.json",
     "test": "vitest run",
     "test:watch": "vitest",
     "lint": "tsc --noEmit",

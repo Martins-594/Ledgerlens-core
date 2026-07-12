@@ -1720,6 +1720,8 @@ def benford_calibrate(
     """Recompute the Benford digit-frequency baseline for an asset pair from stored trades."""
     from detection.benford_baseline import BenfordBaselineCalibrator
 
+import utils.transport
+import utils.session
     calibrator = BenfordBaselineCalibrator()
     baseline = calibrator.calibrate(asset_pair, window_days=days)
     typer.echo(
